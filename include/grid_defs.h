@@ -17,11 +17,11 @@ struct GridNavigationState
     short int iGrid = 0;
     short int jGrid = 0;
 
-    enum HEADING {
+    enum DIRECTION {
         EAST,
         NORTH,
         WEST,
         SOUTH,
     };
-    HEADING currHeading = NORTH;
+    DIRECTION direction = NORTH;
 };
